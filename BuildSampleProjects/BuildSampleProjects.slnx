@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CppCliLib/CppCliLib.vcxproj" />
+  <Project Path="CSharpApp/CSharpApp.csproj" />
+  <Project Path="NativeCpp/NativeCpp.vcxproj" Id="16148bfd-28db-4f0c-9721-605d7847c15a" />
+  <Project Path="NUnitTest/NUnitTest.csproj" Id="188a0724-a203-488d-aef1-cde6c1c62aca" />
+</Solution>
